@@ -1,0 +1,115 @@
+/* General Layout */
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    font-family: "Segoe UI", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px;
+}
+
+/* Title */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #1f4e79;
+    font-weight: 600;
+}
+
+/* Upload Section */
+.upload-section {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 40px;
+    box-shadow: 0px 6px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    width: 500px;
+}
+
+/* File Input */
+input[type="file"] {
+    display: block;
+    margin: 20px auto;
+    background-color: #ffffff;
+    color: #333;
+    border: 2px solid #d0d7de;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+input[type="file"]::-webkit-file-upload-button {
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+input[type="file"]::-webkit-file-upload-button:hover {
+    background-color: #163b5c;
+}
+
+/* Analyze Button */
+button {
+    background-color: #ff7f32;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #e86b21;
+    transform: translateY(-2px);
+}
+
+/* Video Preview */
+.video-container {
+    margin-top: 35px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0px 6px 25px rgba(0, 0, 0, 0.08);
+    width: 550px;
+}
+
+video {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Result Box */
+.result-box {
+    margin-top: 25px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 6px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+.result-safe {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.result-suspicious {
+    color: #c62828;
+    font-weight: bold;
+}
+
+.result-probability {
+    font-size: 1rem;
+    color: #666;
+}
